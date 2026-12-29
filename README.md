@@ -1,10 +1,10 @@
 ### Hi, I'm Renke Wang (王人可)
 
-I am a Ph.D. student in Computer Science at Nanjing University of Science and Technology. I work on 3D humans: recovering body meshes from multi-view images, recovering human motion from moving cameras, and rendering clothed people.
+I am a Ph.D. student in Computer Science. I work on 3D humans: recovering body meshes from multi-view images, recovering human motion from moving cameras, and rendering clothed people.
 
-[Homepage](https://wrk226.github.io) · [Google Scholar](https://scholar.google.com/citations?user=BZG8NcEAAAAJ) · [Email](mailto:wrk226@njust.edu.cn)
+[Homepage](https://wrk226.github.io) · [Google Scholar](https://scholar.google.com/citations?user=BZG8NcEAAAAJ)
 
-<a href="https://github.com/wrk226/DiffProxy"><img src="https://wrk226.github.io/images/DiffProxy.jpg" width="640" alt="DiffProxy compared with other human mesh recovery methods"></a>
+<a href="https://github.com/wrk226/DiffProxy"><img src="https://wrk226.github.io/images/DiffProxy-teaser.webp" width="800" alt="Input video on the left of the moving line, body mesh recovered by DiffProxy on the right"></a>
 
 | Paper | Venue | What it does | Links |
 |---|---|---|---|
